@@ -1,6 +1,6 @@
 # Draft title: "Trustchain: blockchain transactions for identity, trade, and legal registries".
 
-Authors: Delft University of Technology as initiator, invite RvIG, Chamber of Commerce, Land Registry Agency to possibly join. With a readable draft might aim to include BC3 figurehead, DNB/AFM, banks, even StartupDelta?
+Authors: Delft University of Technology as initiator, possibly try to invite RvIG, Chamber of Commerce, Land Registry Agency. With a readable draft might aim to additionally include BC3 figurehead, DNB/AFM, banks, as an option even StartupDelta?
 
 #### very tight deadlines
 - July 10: first readable draft, distributed to partners
@@ -23,10 +23,13 @@ _We outline a trust-based blockchain architecture, present partial implementatio
 ### introduction
  - current 2nd generation stuff (bitcoin,ethereum)
  - next generation vision: scalability and distributed database paradigm
- 
+
  architectural outline for BC3 vision.
  Existing proposals for Bitcoin and Ethereum aim to build an entire socio-economic ecosystem from cratch. So far they failed.
- 
+
+Stated in [[REF](https://papers.ssrn.com/soL3/papers.cfm?abstract_id=2943227)]: "the present economic systems are highly centralised in nature. They are prone to single point failures, i.e. a failure by the central authority has a cascading effect on the whole economy. Moreover, due to the centralised nature of the setup, any failures have to be corrected by the central authority alone. Local solutions can only be temporary in
+nature. Thus, self-correcting mechanisms are lacking in a centralised (i.e a central bank) economic system."
+
 ### future blockchain scenarios
 - ICO crash and ecosystem failure
 - chronic darknet and tax evasion currency

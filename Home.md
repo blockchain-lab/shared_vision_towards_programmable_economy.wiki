@@ -70,7 +70,7 @@ financiele verplichtingen tot bedrag Z.
 - elastic persistent storage of data, metadata, and versioning services
 - transitive trust and real-time incremental reputations for any entity
 - TrustChain: transaction storage fabric and self-governance
-- Business primitives: legally binding identification, authentication, signatures, irrifutable notifications, business transactions, contracts, e-invoicing, e-factoring, and IFTTT logic.
+- Business primitives: legally binding identification, authentication, signatures, irrifutable notifications, business transactions, archiving, contracts, e-invoicing, e-factoring, and IFTTT logic.
 - real-time IBAN/BIC money transfer, conditional payments, currency conversion, clearing, and settlement
 - decentral blockchain-regulated markets
   

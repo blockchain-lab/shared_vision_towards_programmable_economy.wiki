@@ -12,7 +12,9 @@ _We present a blueprint to create the worlds first programmable economy with blo
 Current scientific work on economic organisation is often focussed on helping society decide on the optimal allocation of our limited resources.
 Our aim is to transform money, trust, and markets. Our proposal goes beyond the ambition of the European Union which aims to build a European data economy linked to their "Digital Single Market" strategy._
 
-_First we provide a roadmap to transform our usage of money. By reengineering and building upon existing antiquated payment systems we provide a realistic, legally compliant, and efficient overlay.
+_First we need to address the digital identity problem. ToDo: expand._
+
+_Second we provide a roadmap to transform our usage of money. By reengineering and building upon existing antiquated payment systems we provide a realistic, legally compliant, and efficient overlay. Re-use the existing infrastructure and transform it into loosely coupled autonomous entities.
 We provide a proof-of-principle for making international money transfers with sub-second speed, near-zero commissions, instant clearance, and real-time settlement. No progress is possible without a transformation of our expensive transaction network build in 1970s (swift) using a programming language from the 1950s (cobol)._
 
 _We propose to re-organise parts of the global economy by using the following three rules: replace central decision making with decentral supervision {e.g. in Dutch 'horizontaal toezicht'}, and digital ostracism for rule breaking economic actors.

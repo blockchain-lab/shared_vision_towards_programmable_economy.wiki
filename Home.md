@@ -64,6 +64,7 @@ financiele verplichtingen tot bedrag Z.
 ### TrustChain technology stack
   Our BC3/Delft technology portfolio / stack / architecture consists now of:
 - PUF (REF: Modeling SRAM start-up behavior for physical unclonable functions)
+  This autonomous hardware device offer tamper-proof hardware protection and a physical button for use approval. Together with higher functions within the protocol stack it provides two-factor authentication and legally valid electronic signatures with a _touch-to-sign_ method.
 - self-sovereign identity system for people, organisations and objects
 - identity governance, claim verification and selective attribute revealing
 - biometric-based authentication of people and legal representatives

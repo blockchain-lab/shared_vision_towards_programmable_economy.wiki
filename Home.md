@@ -56,6 +56,8 @@ NoSQL, graph-based,..)
 
 ### Legal registries and asset transfers
 
+BAG register as currently open linked data [[inspiration REF](http://discipl.org/discipl-technology-for-a-future-society/)].
+
 To be determined: offline identificatie van mensen die bepaalde rechtspersonen mogen representeren.
 Openbaar electronisch handtekeningen register; waarin elke bedrijf kan registreren welke
 natuurlijke personen bepaalde authorisaties of verantwoordelijkheden dragen.

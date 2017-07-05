@@ -84,6 +84,10 @@ We simulate the start-up behavior of an SRAM cell using SPICE and BSIM4 65nm mod
 - self-sovereign identity system for people, organisations and objects
 - identity governance, claim verification and selective attribute revealing
 - biometric-based authentication of people and legal representatives
+ [https://arxiv.org/abs/1706.03744](https://arxiv.org/abs/1706.03744)
+Operational open source framework, with low accuracy (proof-of-principle).
+<img src="https://cloud.githubusercontent.com/assets/325224/24321615/e9771e18-1150-11e7-91bf-484d44906fea.png" width="350">
+
 - elastic persistent storage of data, metadata, and versioning services
 - transitive trust and real-time incremental reputations for any entity
 - TrustChain: transaction storage fabric and self-governance

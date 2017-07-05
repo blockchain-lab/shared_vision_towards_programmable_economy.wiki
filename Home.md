@@ -68,6 +68,19 @@ financiele verplichtingen tot bedrag Z.
   Our BC3/Delft technology portfolio / stack / architecture consists now of:
 - PUF (REF: Modeling SRAM start-up behavior for physical unclonable functions)
   This autonomous hardware device offer tamper-proof hardware protection and a physical button for use approval. Together with higher functions within the protocol stack it provides two-factor authentication and legally valid electronic signatures with a _press-to-sign_ method.
+
+For TUDelft publication on PUF technology: "[Modeling SRAM start-up behavior for physical unclonable functions](http://ce-publications.et.tudelft.nl/publications/1298_modeling_sram_startup_behavior_for_physical_unclonable_fun.pdf)"
+
+PUFs in general, SRAM PUFs in particular, can be used as a secure cryptographic key storage mechanism . Fig. 1 shows how such mechanism can be integrated to create a PUF based key storage system.
+![image](https://user-images.githubusercontent.com/325224/27855788-122137a2-616c-11e7-8a8e-32f6a08f8b92.png)
+
+The popular 6Ts SRAM cell (see Fig. 2(a)) consists of two cross-coupled CMOS inverters formed by four transistors (Q 1 with Q5 and Q2 with Q6) and two pass transistors (Q3 and Q4). The pass transistors are used to access the cell for read and write operations. The bitline (BL), the compliment bitline (BLB) and the wordline (WL) are used to access the cell.
+
+![image](https://user-images.githubusercontent.com/325224/27855858-603a9474-616c-11e7-9f6a-5103ac3b8a5e.png)
+
+We simulate the start-up behavior of an SRAM cell using SPICE and BSIM4 65nm models. Process variation PDF for 65nm :
+![image](https://user-images.githubusercontent.com/325224/27855816-27150b34-616c-11e7-9a9d-dd5484403c82.png)
+
 - self-sovereign identity system for people, organisations and objects
 - identity governance, claim verification and selective attribute revealing
 - biometric-based authentication of people and legal representatives

@@ -32,7 +32,7 @@ We provide a proof-of-principle for making international money transfers with su
 
 We propose to re-organise parts of the global economy by using the following three rules: replace central decision making with decentral supervision {e.g. in Dutch 'horizontaal toezicht'}, and digital ostracism for rule breaking economic actors.
 We propose a new decision making doctrine: uncompromising transparency, full openness, and radically decentralised. 
-We believe our blueprint to take many years of effort, but still viable, realistic, and based on technology which is already partly implemented.
+We believe our blueprint to take many years of effort, but still viable, realistic, and based on technology which is already partly implemented and validated.
 
 Our programmable economy blueprint consists of a natively-digital economic system with self-governance to avoid any single-point-of-failure, security grounded upon the laws of physics (avoiding software), radical transparency, publically verifiable claims on economic actors within the blockchain, reputation tracking for each economic actor, elaborate mechanisms to establish trust between strangers, legally frinctionless enforcable contracts, and facilitate a single blockchain-regulated digital marketplace for generic economic value exchange and any-asset trading.
 Digital ostracism or ecosystem banning is our cardinal mechanism to incentivise each participant to contribute towards a global desirable outcome and protect against freeriding, fraud, and abuse.
@@ -92,6 +92,9 @@ Operational open source framework, with low accuracy (proof-of-principle).
 - elastic persistent storage of data, metadata, and versioning services
 - transitive trust and real-time incremental reputations for any entity
 - TrustChain: transaction storage fabric and self-governance
+
+The TrustChain transaction fabric is designed around the notion of agents performing transactions with each other. In comparison to traditional blockchain constructions like Bitcoin or Ethereum, each agent in the TrustChain network maintains and grows their own chain of historical transactions. We now discuss the creation, storage and dissemination of transactions recorded on TrustChain.
+
 - Business primitives: legally binding identification, authentication, signatures, irrifutable notifications, business transactions, archiving, contracts, e-invoicing, e-factoring, and IFTTT logic.
 - real-time IBAN/BIC money transfer, conditional payments, currency conversion, clearing, and settlement
 - decentral blockchain-regulated markets
@@ -105,4 +108,3 @@ Operational open source framework, with low accuracy (proof-of-principle).
 ### Global Mortgage Finance market application
 
 ### Conclusions
-

@@ -113,6 +113,10 @@ This vulnerability is mitigated by including an additional pointer in each block
 
 As users complete transactions with each other, they become quickly entangled with other users. Figure x shows a part of the distributed TrustChain ledger. Seven blocks, created by seven participants are displayed, together forming a directed acyclic graph (DAG). Again, note that each block contains exactly two incoming and two outgoing pointers.
 
+Before a new block is added to a chain, a validation process takes place to verify the consistency and integrity of the local chain. This validation includes a verification of the pointers, hash values, transaction data, and signatures. Only if the aforementioned checks pass, the block is appended to the chain, committed to the local storage and optionally shared with other users.
+
+Our approach differs from second generation blockchains in various ways. First, every user maintains a local chain # idea is related to real world 
+
 - Business primitives: legally binding identification, authentication, signatures, irrifutable notifications, business transactions, archiving, contracts, e-invoicing, e-factoring, and IFTTT logic.
 - real-time IBAN/BIC money transfer, conditional payments, currency conversion, clearing, and settlement
 - decentral blockchain-regulated markets

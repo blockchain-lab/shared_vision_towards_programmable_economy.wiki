@@ -46,6 +46,23 @@ Digital ostracism or ecosystem banning is our cardinal mechanism to incentivise 
 
 We outline a trust-based blockchain architecture, present partial implementation results, and show the possible usage, for instance, land ownership transfer. The scope of our proposal is broad, it should be usable across sectors and possibly replace paper-based procedures. In August 2007 we launched a primitive fully distributed ledger. Based our ledger deployment experience of the past decade we present a global architecture of a third generation blockchain fabric. This technology stack covers the complete range from low-level hardware with our Physical unclonable function prototypes towars our blockchain-regulated decentral marketplace.
 
+### Increasing economic efficiency by decentralized blockchain-regulated markets
+
+Traditionally, inter-organizational coordination is realized through one out of the following methods:
+* by bilateral agreements: easy to arrange (sometimes within a single day), most often used for single transactions (buying a single product or service), not always the most economically efficient outcome; often along existing relations
+* using tenders: for larger, more expensive and/or long-term contracts: more difficult to arrange (may take months), if broadly announced, possibility to obtain most economically efficient outcome; significant risk regarding trust issues
+* through a specialized open market/platform (e.g. power market, AirBnB, eBay, expedia, AMT): if there is a market, this can be quite fast to arrange, and if the traded products are not too complex, often efficient matches are found: trust is taken care of by the market operator/authority; however it takes a lot of effort to set up such a specialized market place
+
+Each of these existing methods perform poor on one of the following criteria: efficiency of allocation / time to agreement / trust-risk / initial set-up costs.
+
+As processes within companies get more and more efficient by automation, there is also a strong demand for increasing the efficiency and reducing the time to agreement with other organizations.
+For example, a demand for high frequency transactions occur when:
+* logistics: exchanging transportation tasks
+* information exchange: coordination of charging slots: EV routing
+* coordinating use of (scarce) capacity on an infrastructure: Frits, Rens, Joris
+
+We present a feasible system architecture for efficient, fast, and secure usage of blockchain technology to coordinate existing businesses.
+
 ### future blockchain scenarios
 - ICO crash and ecosystem failure
 - chronic darknet and tax evasion currency

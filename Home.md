@@ -190,6 +190,9 @@ However, this system leads to significant inefficiencies when arrival conditions
 In particular this holds for travel times, since these may be very uncertain especially around peak times when such reservations matter.
 Reserving a larger time window introduces extra (lost opportunity) costs on the side of the charging station, or booking a later slot introduces extra costs on the side of the driver.
 
-Another solution is a cooperative one.
+Another solution is a cooperative one where all drivers share and coordinate their charging plans among themselves [].
+Previous work has shown which algorithmic solutions can be used to combine stochastic information based on historic travel  information with stochastic policies for routing and charging, and how this can be used for coordinating these policies.
+What is still missing, though, is a system to reliably exchange this information.
+
 
 ### Conclusions

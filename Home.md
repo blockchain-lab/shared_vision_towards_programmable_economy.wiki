@@ -173,6 +173,23 @@ We should note that this experiment does not provide knowledge about the network
 
 ### Land registration application
 
-### Global Mortgage Finance market application
+### Global Mortgage Finance market (application)
+
+### Inter-personal/organizational cooperation (application)
+
+As an example of the broad applicability of a trust network, please consider the following coordination problem.
+Electric vehicles (EVs) have a limited driving range defined by their installed battery capacity, which is limited because batteries are large, heavy and costly.
+Consequently, for longer drives they need to recharge, in a way similar to the refueling of fossil-fuel-based vehicles.
+Very different, however, is the time it typically takes for such a refill: for EVs this can be anywhere from 30 minutes to several hours.
+This is a problem in particular when the capacity at recharging stations is limited: if a driver arrives at a charging station (with an almost empty battery) and has to wait for another car to be charged first, this has a significant  effect on the total travel time.
+Apart from the solution to design such charging stations for peak capacity requirements, solutions have been proposed to better coordinate the time and location where vehicles charge.
+
+For example, a charging station could offer a reservation system where drivers can book a charging slot in advance as soon as they know at what time they will arrive at the station [].
+Such a system would require only bilateral trust and systems like these have been around (without a blockchain) for many years, e.g., for administration purposes at governmental front desks, restaurants, etc..
+However, this system leads to significant inefficiencies when arrival conditions are not completely certain.
+In particular this holds for travel times, since these may be very uncertain especially around peak times when such reservations matter.
+Reserving a larger time window introduces extra (lost opportunity) costs on the side of the charging station, or booking a later slot introduces extra costs on the side of the driver.
+
+Another solution is a cooperative one.
 
 ### Conclusions

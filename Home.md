@@ -109,6 +109,11 @@ We simulate the start-up behavior of an SRAM cell using SPICE and BSIM4 65nm mod
 - self-sovereign identity system for people, organisations and objects
 - identity governance, claim verification and selective attribute revealing
 - biometric-based authentication of people and legal representatives
+
+We present a mobile biometric-based authentication system that does not involve any central authority or specialized, licensed hardware. An proof-of-principle mobile application has been developed for Android, capable of matching fingerprints using the built-in device camera. This work provides a solution for portable trust and our framework has been specifically designed to serve as a building block for a self-sovereign identity solution.
+
+The algorithm for fingerprint acquisition is divided into three components. First, the user opens the application and takes a photo of his or her finger inside an elliptic-shaped area. TODO finish
+
  [https://arxiv.org/abs/1706.03744](https://arxiv.org/abs/1706.03744)
 Operational open source framework, with low accuracy (proof-of-principle).
 <img src="https://cloud.githubusercontent.com/assets/325224/24321615/e9771e18-1150-11e7-91bf-484d44906fea.png" width="350">

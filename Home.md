@@ -21,7 +21,18 @@ _Our blueprint is ambitious, will take years to realise, and is impossible to im
 
 In May 1962 the vision of a "[time-sharing computer system with many
 remote stations](http://dl.acm.org/citation.cfm?id=1460847)" was presented, known as The Internet today.
-This development has lead to online communities, [ownership of digital assets](https://www.degruyter.com/view/j/eplj.2016.5.issue-2/eplj-2016-0009/eplj-2016-0009.xml?format=INT), and network-empowered individuals.
+This development has lead to online communities, a boost in productivity, [ownership of digital assets](https://www.degruyter.com/view/j/eplj.2016.5.issue-2/eplj-2016-0009/eplj-2016-0009.xml?format=INT), and network-empowered individuals.
+
+We present a vision of a similar challenging scope, to re-invent our global economy based on the organisational principle of self-governance, facilitated by digital trust, and using blockchain technology.
+Joseph Stiglitz co-authored the "Architecture of Economic Systems" in 1985, describing how decision making units can be organized together within a system. It presents a basic framework to compare the performance of decentralized and centralized economic systems. Blockchain technology enables new organisational principles beyond traditional concepts such as decentralized or market-driven economies.
+We call our organisational principle a "self-sovereign economy", applying ideas fundamentally concerned with freedom of individuals, embedding a natural disposition to trust, and combining it with a very unforgiving mechanism for rule breaking economic actors: digital ostracism.
+
+Our work adds architectural details, feasible laws, and operational prototypes to somewhat similar idea introduced in 2015 by consultancy firm Gartner Inc., called the "programmable economy". _"The programmable economy, enabled by metacoin platforms and smart technologies, will support new forms of value exchange, new kinds of markets (including dynamically defined on-demand markets), and new kinds of economies such as the attention economy, the reputation economy, the on-demand economy and the resource optimization economy."_[[REF](http://www.gartner.com/newsroom/id/3146018)]
+
+ToDo: self-sovereign economy
+one with full sovereignty of all decision making entities, full transparency of their past performance, and 
+In this article we present an enhancement to the decentralized
+New laws and principles to structure economic activity.
 
 ToDo: Citizen empowerment, money without banks, etc.
  

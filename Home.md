@@ -19,6 +19,17 @@ _Our blueprint is ambitious, will take years to realise, and is impossible to im
 - current 2nd generation stuff (bitcoin,ethereum)
 - next generation vision: scalability and distributed database paradigm
 
+In May 1962 the vision of a "[time-sharing computer system with many
+remote stations](http://dl.acm.org/citation.cfm?id=1460847)" was presented, known as The Internet today.
+This development has lead to online communities, [ownership of digital assets](https://www.degruyter.com/view/j/eplj.2016.5.issue-2/eplj-2016-0009/eplj-2016-0009.xml?format=INT), and network-empowered individuals.
+
+ToDo: Citizen empowerment, money without banks, etc.
+ 
+1962 advice " 'to begin is everything',
+even if it is necessary at first to
+build research systems along lines that
+would be uneconomic for widespread application."
+
  architectural outline for BC3 vision.
  Existing proposals for Bitcoin and Ethereum aim to build an entire socio-economic ecosystem from cratch. So far they failed.
 

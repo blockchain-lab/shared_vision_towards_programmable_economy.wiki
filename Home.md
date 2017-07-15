@@ -92,19 +92,14 @@ financiele verplichtingen tot bedrag Z.
 ### TrustChain technology stack
   Our BC3/Delft technology portfolio / stack / architecture consists now of:
 - PUF (REF: Modeling SRAM start-up behavior for physical unclonable functions)
-  This autonomous hardware device offer tamper-proof hardware protection and a physical button for use approval. Together with higher functions within the protocol stack it provides two-factor authentication and legally valid electronic signatures with a _press-to-sign_ method.
+
+A physical uncloneable function (PUF) is a physical device that is easy to manufactor but practically infeasible to duplicate, due to process variation of the integrated circuit in the device. Their typical usage can be found in applications, requiring a high level of security, for instance, self-sovereign identity. The devices offers tamper-proof and safe storage of cryptographic keys. Each PUF device contains an unique fingerprint, determined by the randomness of embedded components. A PUF responds to challenges and leads to unique but unpredictable responses, together forming a challenge-response pair (CRP). These challenges can be initiated with a physical _press-to-sign_ button on the device.
+
+A key-storage system based on a PUF can be built in the following way. The mechanism proceeds in two phases, the enrollment phase, where a key, based on a PUF fingerprint is generated and stored and the reconstruction phase, which restores the secret key that was generated during the enrollment phase. This process is displayed in Figure x.
+* Enrollment phase: first, the reference response of the targeted PUF is measured. This response is used as input for the Fuzzy Extractor, which consists of a privacy amplification module and ECC encoding. The privacy amplification module converts the PUF reference response to a usable cryptographic key. Additionally, helper data is computed using error-correcting code (ECC) encoding and stored in memory attached to the device. This helper data itself is not sufficient to restore the secret key and is used during the reconstruction phase.
+* Reconstruction phase: reconstruction starts by measuring the PUF response, which is used as input for the Fuzzy Extractor. The helper data, generated during enrollment, is used to perform the information reconciliation and generates the PUF reference response. After privacy amplification, the programmed key is restored.
 
 For TUDelft publication on PUF technology: "[Modeling SRAM start-up behavior for physical unclonable functions](http://ce-publications.et.tudelft.nl/publications/1298_modeling_sram_startup_behavior_for_physical_unclonable_fun.pdf)"
-
-PUFs in general, SRAM PUFs in particular, can be used as a secure cryptographic key storage mechanism . Fig. 1 shows how such mechanism can be integrated to create a PUF based key storage system.
-![image](https://user-images.githubusercontent.com/325224/27855788-122137a2-616c-11e7-8a8e-32f6a08f8b92.png)
-
-The popular 6Ts SRAM cell (see Fig. 2(a)) consists of two cross-coupled CMOS inverters formed by four transistors (Q 1 with Q5 and Q2 with Q6) and two pass transistors (Q3 and Q4). The pass transistors are used to access the cell for read and write operations. The bitline (BL), the compliment bitline (BLB) and the wordline (WL) are used to access the cell.
-
-![image](https://user-images.githubusercontent.com/325224/27855858-603a9474-616c-11e7-9f6a-5103ac3b8a5e.png)
-
-We simulate the start-up behavior of an SRAM cell using SPICE and BSIM4 65nm models. Process variation PDF for 65nm :
-![image](https://user-images.githubusercontent.com/325224/27855816-27150b34-616c-11e7-9a9d-dd5484403c82.png)
 
 - self-sovereign identity system for people, organisations and objects
 - identity governance, claim verification and selective attribute revealing

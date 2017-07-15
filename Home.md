@@ -8,9 +8,7 @@ Authors: Delft University of Technology as initiator, possibly try to invite RvI
 - July 22: Scientific Journal submission!
 
 **abstract**
-_We present a blueprint to create a programmable economy, using blockchain technology as the main organisational principle, supported by key players within an existing economy. We claim that our blueprint is the first proposal based on experimental science, for each part of our design we crafted an operational prototype._
-
-_Current scientific work on economic organisation is often focused on helping society decide on the optimal allocation of our limited resources. Our proposal goes beyond the ambition of the European Union, which aims to build a European data economy linked to their "Digital Single Market" strategy. Our aim is to transform digital identity, money, trust, and markets. Each layer in our blueprint is designed to reinforce the strength, usability and profitability of the other layers. Our leading and illustrative use-case is the following value chain: the mortgage process, transfer of real-estate ownership, and selling on an open market of housing investments._
+_New platforms have disrupted the taxi business (Uber), hospitality (Airbnb), tourism (booking, expedia), and marketplaces (Amazon, Alibaba). We take these validated concepts to the next level, generalise their operating principles, and combined these fragmented platforms into a single infrastructure. We propose a new organisational principles for our economy, called a self-sovereign economy. Each layer in our proposed economic blueprint is designed to reinforce the strength, usability and profitability of the other layers. Our aim is to transform digital identity, money, trust, and markets. Our leading and illustrative use-case is the following value chain: the mortgage process, transfer of real-estate ownership, and selling on an open market of housing investments._
 
 _Our blueprint is ambitious, will take years to realise, and is impossible to implement by a single organisation. Like Email, GSM, and GPS, our programmable economy facilitates new business opportunities and alters existing business practices. First, we outline a solution for the digital identity problem using a blockchain and self-sovereign identity prototype with end-to-end cryptographic integrity checks, avoiding data honeypots, and void of central gatekeepers. Second, we outline our ideas to re-architect the existing banking system for sub-second electronic business transactions, beyond the current slow and costly money transfers. Third, we provide a realistic roadmap to upgrade the trust and two-way rating system used by renting platform Airbnb and other pioneers to a global public infrastructure with ability to rate any legal entity, offering full openness, and storage on our tamper-proof blockchain. Finally, based on trustworthiness reports, trust calculations, and sub-second money transfers we demonstrate our Internet-deployed decentral marketplace can trade any asset and can be applied to any value transfer network._
 
@@ -25,14 +23,19 @@ This development has lead to online communities, a boost in productivity, [owner
 
 We present a vision of a similar challenging scope, to re-invent our global economy based on the organisational principle of self-governance, facilitated by digital trust, and using blockchain technology.
 Joseph Stiglitz co-authored the "Architecture of Economic Systems" in 1985, describing how decision making units can be organized together within a system. It presents a basic framework to compare the performance of decentralized and centralized economic systems. Blockchain technology enables new organisational principles beyond traditional concepts such as decentralized or market-driven economies.
-We call our organisational principle a "self-sovereign economy", applying ideas fundamentally concerned with freedom of individuals, embedding a natural disposition to trust, and combining it with a very unforgiving mechanism for rule breaking economic actors: digital ostracism.
+We call our organisational principle a "self-sovereign economy", applying ideas fundamentally concerned with freedom of individuals, embedding a natural disposition to trust, and combining it with a very unforgiving blockchain-based mechanism for rule breaking economic actors: digital ostracism.
 
-Our work adds architectural details, feasible laws, and operational prototypes to somewhat similar idea introduced in 2015 by consultancy firm Gartner Inc., called the "programmable economy". _"The programmable economy, enabled by metacoin platforms and smart technologies, will support new forms of value exchange, new kinds of markets (including dynamically defined on-demand markets), and new kinds of economies such as the attention economy, the reputation economy, the on-demand economy and the resource optimization economy."_[[REF](http://www.gartner.com/newsroom/id/3146018)]
+Our work has more architectural details, feasible laws, and operational prototypes when compared to a somewhat similar idea by consultancy firm Gartner Inc. from 2015, dubbed the programmable economy. They describe it as _"the programmable economy, enabled by metacoin platforms and smart technologies, will support new forms of value exchange, new kinds of markets (including dynamically defined on-demand markets), and new kinds of economies such as the attention economy, the reputation economy, the on-demand economy and the resource optimization economy."_[[REF](http://www.gartner.com/newsroom/id/3146018)]
 
 ToDo: self-sovereign economy
-one with full sovereignty of all decision making entities, full transparency of their past performance, and 
+self-governance.
+We present a blueprint for creating a self-sovereign economy. Our proposal is based on experimental science, for each component within our architecture we crafted an operational prototype and conducted real-world testing.
+One with full sovereignty of all decision making entities, full transparency of their past performance, and 
 In this article we present an enhancement to the decentralized
 New laws and principles to structure economic activity.
+
+Rapid progress of technology has impacted our notion of trust!
+We step in the car of a stranger (Uber), sleep without worries in house of a stranger (Airbnb.
 
 ToDo: Citizen empowerment, money without banks, etc.
  

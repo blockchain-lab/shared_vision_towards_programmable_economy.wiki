@@ -19,13 +19,6 @@ _Our blueprint is ambitious, will take years to realise, and is impossible to im
 - current 2nd generation stuff (bitcoin,ethereum)
 - next generation vision: scalability and distributed database paradigm
 
-Commoditisation of communication, computation, storage, and the digitalisation of economic activity in general 
-has given rise to the Internet economy. In August 1858 the first message traveled along the transatlantic telegraph cable. The fastest possible message exchange between the Americas and Europe took 10 days before the rise of electronic communication, using a ship. In March 2017 Nokia and Facebook successfully tested a trans-atlantic optical cable with "flexibly [to] adjust transmission capacity to near the physical limits", capable of reaching speeds of [32 Tb/s per fiber](http://maritime-executive.com/article/nokia-and-facebook-set-subsea-efficiency-record).
-
-"Rapid advances in Internet technologies and the subsequent proliferation of economic activity on the Internet have given rise to the Internet Economy. Its rapid growth, size and potential have prompted comparisons between this historic development and the Industrial Revolution.
-
-While the physical aspects of any economy are still based on raw materials like steel, oil and gas, the Internet Economy is fundamentally different. This economy relies on high speed Internet networks and Internet applications - new competitive tools for business and electronic intermediaries to increase the efficiency of Internet-driven markets."
-
  architectural outline for BC3 vision.
  Existing proposals for Bitcoin and Ethereum aim to build an entire socio-economic ecosystem from cratch. So far they failed.
 

@@ -1,6 +1,6 @@
 # Laws for creating trust in the blockchain age
 
-Authors: Delft University of Technology as initiator, possibly try to invite RvIG, Chamber of Commerce, Land Registry Agency. With a readable draft might aim to additionally include BC3 figurehead, DNB/AFM, banks, as an option even StartupDelta?
+Authors: Delft University of Technology, invite RvIG, Chamber of Commerce, Land Registry Agency. Possibly BC3, DNB/AFM, banks, optionally StartupDelta?
 
 #### very tight deadlines
 - July 10: first readable draft, distributed to partners

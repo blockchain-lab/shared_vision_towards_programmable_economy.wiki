@@ -1,4 +1,4 @@
-# Laws for creating trust
+# Laws for creating trust in the blockchain age
 
 Authors: Delft University of Technology as initiator, possibly try to invite RvIG, Chamber of Commerce, Land Registry Agency. With a readable draft might aim to additionally include BC3 figurehead, DNB/AFM, banks, as an option even StartupDelta?
 
@@ -13,9 +13,16 @@ _New platforms have disrupted the taxi business (Uber), hospitality (Airbnb), to
 _Our blueprint is ambitious, will take years to realise, and is impossible to implement by a single organisation. Like Email, GSM, and GPS, our programmable economy facilitates new business opportunities and alters existing business practices. First, we outline a solution for the digital identity problem using a blockchain and self-sovereign identity prototype with end-to-end cryptographic integrity checks, avoiding data honeypots, and void of central gatekeepers. Second, we outline our ideas to re-architect the existing banking system for sub-second electronic business transactions, beyond the current slow and costly money transfers. Third, we provide a realistic roadmap to upgrade the trust and two-way rating system used by renting platform Airbnb and other pioneers to a global public infrastructure with ability to rate any legal entity, offering full openness, and storage on our tamper-proof blockchain. Finally, based on trustworthiness reports, trust calculations, and sub-second money transfers we demonstrate our Internet-deployed decentral marketplace can trade any asset and can be applied to any value transfer network._
 
 ### introduction
-- General storyline.
-- current 2nd generation stuff (bitcoin,ethereum)
-- next generation vision: scalability and distributed database paradigm
+Humanity has a disposition to trust, meaning the tendency of individuals to be willing to depend on others.
+Technology is altering our notion trust. Technology platforms such as Uber and Airbnb disrupt the way apartments are rented out and how taxi services are provided. 
+
+Trust is essential for these platforms: people step into the car of a person they never met before or let strangers sleep in their spare room without worries.
+These platforms use rating systems as the foundation for their quality and safety measures, pretesting for potentially dangerous drivers and prescreening is [minimal](http://www.cnbc.com/2016/02/23/understanding-ubers-five-star-rating-system.html).
+Both driver and passengers are requested to use the Uber smartphone app to provide feedback on their experience. The software average the 1 to 5-star rating of the most recent [500 trips](https://help.uber.com/h/7b64dda6-78f5-4575-b7da-3c9e40d2c816). Quality rating of a driver with 4 stars result in immediate [termination](https://www.forbes.com/sites/ellenhuet/2014/10/30/uber-driver-firing-policy/#7d29b53b1527). 
+The traditional dynamics of trust are altered on these platforms. Regulations are under [pressure](https://www.ft.com/content/6f4ac284-362b-11e7-99bd-13beb0903fa3?mhq5j=e3), some courts found that Uber violated local taxi rules [1](http://www.reuters.com/article/us-uber-denmark-idUSKBN13R14G)[2](http://www.reuters.com/article/us-uber-tech-southkorea-idUSKBN17S09F)[3](http://www.reuters.com/article/us-uber-netherlands-investigation-idUSKBN0N81G620150417).
+Emphasis is moved from up front screening of economic actors towards a continuous feedback loop. The laws which govern trust, terminations, and access to marketplaces is no longer the exclusive domains of national law. The laws of trust are now partly inside commercial software.
+
+ToDo: Empowered citizens
 
 In May 1962 the vision of a "[time-sharing computer system with many
 remote stations](http://dl.acm.org/citation.cfm?id=1460847)" was presented, known as The Internet today.

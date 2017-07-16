@@ -17,10 +17,19 @@ Humanity has a disposition to trust, meaning the tendency of individuals to be w
 Technology is altering our notion trust. Technology platforms such as Uber and Airbnb disrupt the way apartments are rented out and how taxi services are provided. 
 
 Trust is essential for these platforms: people step into the car of a person they never met before or let strangers sleep in their spare room without worries.
-These platforms use rating systems as the foundation for their quality and safety measures, pretesting for potentially dangerous drivers and prescreening is [minimal](http://www.cnbc.com/2016/02/23/understanding-ubers-five-star-rating-system.html).
-Both driver and passengers are requested to use the Uber smartphone app to provide feedback on their experience. The software average the 1 to 5-star rating of the most recent [500 trips](https://help.uber.com/h/7b64dda6-78f5-4575-b7da-3c9e40d2c816). Quality rating of a driver with 4 stars result in immediate [termination](https://www.forbes.com/sites/ellenhuet/2014/10/30/uber-driver-firing-policy/#7d29b53b1527). 
-The traditional dynamics of trust are altered on these platforms. Regulations are under [pressure](https://www.ft.com/content/6f4ac284-362b-11e7-99bd-13beb0903fa3?mhq5j=e3), some courts found that Uber violated local taxi rules [1](http://www.reuters.com/article/us-uber-denmark-idUSKBN13R14G)[2](http://www.reuters.com/article/us-uber-tech-southkorea-idUSKBN17S09F)[3](http://www.reuters.com/article/us-uber-netherlands-investigation-idUSKBN0N81G620150417).
-Emphasis is moved from up front screening of economic actors towards a continuous feedback loop. The laws which govern trust, terminations, and access to marketplaces is no longer the exclusive domains of national law. The laws of trust are now partly inside commercial software.
+These platforms use rating systems as the foundation for their quality and safety measures, pre-testing for potentially dangerous drivers and prescreening is [reduced](http://www.cnbc.com/2016/02/23/understanding-ubers-five-star-rating-system.html).
+Both driver and passengers are requested to use the Uber smartphone app to provide feedback on their experience. The software average the 1 to 5-star rating of the most recent [500 trips](https://help.uber.com/h/7b64dda6-78f5-4575-b7da-3c9e40d2c816). If this average quality rating of a driver dropes below a certain level, it automatically triggers [termination](https://www.forbes.com/sites/ellenhuet/2014/10/30/uber-driver-firing-policy/#7d29b53b1527). 
+The traditional dynamics of trust are altered on these platforms. Employment regulations are under [pressure](https://www.ft.com/content/6f4ac284-362b-11e7-99bd-13beb0903fa3?mhq5j=e3), some courts found that Uber violated local taxi regulations [[1](http://www.reuters.com/article/us-uber-denmark-idUSKBN13R14G),[2](http://www.reuters.com/article/us-uber-tech-southkorea-idUSKBN17S09F),[3](http://www.reuters.com/article/us-uber-netherlands-investigation-idUSKBN0N81G620150417)].
+For the UK these platforms are responsible for reducing fixed employment levels by a few percent, lowered unemployment levels, move towards zero-hour contracts and self-employment. A UK government report states that currently 1.1 million people work within this _gig economy_.
+The laws which govern trust, employment terminations, and access to marketplaces is no longer the exclusive domain of national law. The laws of trust are now partly inside commercial software.
+
+First, we created an operational open source prototype of the core Uber functionality, matching drivers and passengers. Our non-profit alternative aims to be more transparent, fair, and open. Second, we created a alternative set of rules and principles for the emergence of trust, using only the repeated interactions between strangers. Third, we present a blueprint of a public infrastructure and prototypes for each part of this blueprint for the gig economy. Our proposed public infrastructure in principle should be able to offer non-profit alternative to current matchmaking platforms (e.g. Uber, TaskRabbit, Amazon, Expedia, Booking, etc.). Finally, we hint at how such an infrastructure might be used to realise what has become known as the _programmable economy_.
+
+### Problem description: coordination and trust
+
+We propose a new organisational principles for our economy, called a self-sovereign economy. Each layer in our proposed economic blueprint is designed to reinforce the strength, usability and profitability of the other layers. Our aim is to transform digital identity, money, trust, and markets. 
+
+We will open a new direction for science by pioneering the future sharing economy (non-profit, open, and fair).
 
 ToDo: Empowered citizens
 

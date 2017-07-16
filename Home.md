@@ -1,4 +1,4 @@
-# Trustchain: blockchain transactions for identity, trade, and legal registries
+# Laws for creating trust
 
 Authors: Delft University of Technology as initiator, possibly try to invite RvIG, Chamber of Commerce, Land Registry Agency. With a readable draft might aim to additionally include BC3 figurehead, DNB/AFM, banks, as an option even StartupDelta?
 

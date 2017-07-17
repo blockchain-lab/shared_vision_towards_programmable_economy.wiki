@@ -108,7 +108,7 @@ We present a feasible system architecture for efficient, fast, and secure usage 
 
 ### System architecture
 
-https://user-images.githubusercontent.com/325224/28267648-4377350c-6afb-11e7-900c-739427c0188b.png
+![image](https://user-images.githubusercontent.com/325224/28267648-4377350c-6afb-11e7-900c-739427c0188b.png)
 
 The National Bank stated that "if the blockchain is the answer what is the question".
  

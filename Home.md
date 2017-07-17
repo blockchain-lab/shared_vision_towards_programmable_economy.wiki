@@ -106,6 +106,12 @@ For example, a demand for high frequency transactions occur when:
 
 We present a feasible system architecture for efficient, fast, and secure usage of blockchain technology to coordinate existing businesses.
 
+### The State of the Blockchain
+
+ToDo: keep in special issue scope
+```technische uitleg en huidige technologische stavaza.```
+
+
 ### System architecture
 
 ![image](https://user-images.githubusercontent.com/325224/28267648-4377350c-6afb-11e7-900c-739427c0188b.png)

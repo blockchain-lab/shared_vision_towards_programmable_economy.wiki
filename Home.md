@@ -106,23 +106,21 @@ For example, a demand for high frequency transactions occur when:
 
 We present a feasible system architecture for efficient, fast, and secure usage of blockchain technology to coordinate existing businesses.
 
-### future blockchain scenarios
-- ICO crash and ecosystem failure
-- chronic darknet and tax evasion currency
-- fancy Edifact,XML,json replacement
-- underhyped: new paradigm for identity and global trust
+### System architecture
+
+https://user-images.githubusercontent.com/325224/28267648-4377350c-6afb-11e7-900c-739427c0188b.png
+
+The National Bank stated that "if the blockchain is the answer what is the question".
  
- The National Bank stated that if the blockchain is the answer what is the questions.
- 
-### Current and future distributed database models
+### Distributed databases for trust, value transfer, and legal registries
+
+How to store and govern authoritative answers to ownership questions.
 
 - cybercurrency versus blockchain database (.js)
 - yet another distributed database model (Hierarchical, relational,
 NoSQL, graph-based,..)
 - new: permissionless, no servers, no central governance
 - new ownership model: nobody owns the blockchain-database
-
-### Legal registries and asset transfers
 
 BAG register as currently open linked data [[inspiration REF](http://discipl.org/discipl-technology-for-a-future-society/)].
 

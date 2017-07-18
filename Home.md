@@ -36,6 +36,7 @@ We propose a new organisational principles for our economy, called a self-sovere
 We will open a new direction for science by pioneering the future sharing economy (non-profit, open, and fair).
 
 ToDo: Empowered citizens
+[financial sovereignty](http://www.persee.fr/doc/ecofi_1767-4603_2009_hos_9_1_5491)
 
 In May 1962 the vision of a "[time-sharing computer system with many
 remote stations](http://dl.acm.org/citation.cfm?id=1460847)" was presented, known as The Internet today.

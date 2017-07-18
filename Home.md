@@ -114,7 +114,7 @@ ToDo: keep in special issue scope
 
 ### System architecture
 
-![image](https://github.com/blockchain-lab/shared_vision_towards_programmable_economy/blob/master/blockchain-2.png)
+![image](https://github.com/blockchain-lab/shared_vision_towards_programmable_economy/blob/master/tech_stack.png)
 
 The National Bank stated that "if the blockchain is the answer what is the question".
  

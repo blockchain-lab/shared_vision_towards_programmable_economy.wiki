@@ -230,7 +230,9 @@ We extend our TrustChain architecture with a fault-tolerant, horizontal scalable
   
 ### TrustChain experiments
 
-TODO write about scalable consensus
+We have implemented TrustChain and the scalable consensus mechanism discussed in Section x. This section will focus on experimentation to assess the global transaction throughput and consensus duration. It is assumed that every node generates two transactions per second. We investigate the effect of the number of facilitators in the network; due to implementation-specific constraints, our network can host at most 32 facilitators. We investigate two modes of transaction processing. The first mode is the fixed-neighbour mode where a user only transacts with their immediate neighbours. In the second mode, called random-neighbour mode, for every transaction we select a random user in the network to transact with. The size of each transaction is approximately 500 bytes. It is assumed that every user knows the IP address and identity of all other users. All experiments are executed on the DAS-5 supercomputer.
+
+
 
 ### Land registration application
 

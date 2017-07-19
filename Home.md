@@ -232,7 +232,13 @@ We extend our TrustChain architecture with a fault-tolerant, horizontal scalable
 
 We have implemented TrustChain and the scalable consensus mechanism discussed in Section x. This section will focus on experimentation to assess the global transaction throughput and consensus duration. It is assumed that every node generates two transactions per second. We investigate the effect of the number of facilitators in the network; due to implementation-specific constraints, our network can host at most 32 facilitators. We investigate two modes of transaction processing. The first mode is the fixed-neighbour mode where a user only transacts with their immediate neighbours. In the second mode, called random-neighbour mode, for every transaction we select a random user in the network to transact with. The size of each transaction is approximately 500 bytes. It is assumed that every user knows the IP address and identity of all other users. All experiments are executed on the DAS-5 supercomputer.
 
+![image](https://github.com/blockchain-lab/shared_vision_towards_programmable_economy/blob/master/throughput-vs-population-fixed.png)
 
+![image](https://github.com/blockchain-lab/shared_vision_towards_programmable_economy/blob/master/throughput-vs-population-random.png)
+
+The global throughput of the mechanism is displayed in Figure x and y. On the horizontal axis, the network size is shown as the amount of users whereas the vertical axis denotes the transaction throughput in transactions per second. As a first observation, note the linear relationship in both figures between the population size and transaction throughput; this strongly indicates the horizontal scalability property for a network up to 1200 users. In both figures, the throughput rate lowers when the number of facilitators in increased. This is explained by the fact that more facilitators require additional network communication between users, introducing overhead and latency.
+
+An additional observation is that the overall throughput in Figure y where users interact with random neighbours, is lower than in Figure x, where we transact with predetermined neighbours. This is caused by a caching mechanism where network communication is saved when interacting multiple times with the same user. This caching mechanism does not provide benefits when transacting with random users, leading to more network communication. While the fixed-neighbour approach might not be an adequate representation of the real world (users also transact with strangers), it is helpful to analyse and understand the characteristics of the consensus mechanism.
 
 ### Land registration application
 
